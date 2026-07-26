@@ -1,0 +1,39 @@
+/* ==========================================
+   Safe CSS Reset (Безпечна нормалізація)
+   ========================================== */
+
+/* 1. Скидання стандартних margins та paddings */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Базові налаштування body */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 3. Прибрання маркерів для списків */
+ul,
+ol {
+  list-style: none;
+}
+
+/* 4. Безопечна робота з зображеннями (не ламає flex/grid) */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 5. Успадкування шрифтів для форм */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}

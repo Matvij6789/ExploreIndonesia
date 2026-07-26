@@ -1,0 +1,24 @@
+.header{
+
+&-link{
+font-family: DM Sans;
+text-decoration: none;
+color: #FFFFFF;
+}
+&-list{
+list-style: none;
+display: flex;
+gap: 60px;
+align-items: center;
+}
+&-logo{
+width: 100px;
+font-family: DM Sans;
+text-decoration: none;
+color: #FFFFFF;
+display: flex;
+gap: 10px;
+}
+
+}
+
